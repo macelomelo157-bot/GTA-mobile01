@@ -1,0 +1,15 @@
+LIFECITY ANDROID TEST — PROJETO PARA GERAR APK
+
+Este pacote contém um projeto Android Studio com uma WebView que abre a demo LifeCity localmente.
+Ele NÃO é o APK compilado. O ambiente usado para preparar este pacote não possui Android SDK, Gradle ou ferramentas de assinatura, então não foi possível gerar um APK instalável aqui.
+
+COMO GERAR O APK:
+1. Abra este projeto no Android Studio (computador).
+2. Aguarde o Gradle sincronizar e instalar os componentes solicitados.
+3. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
+4. O APK de teste será criado em app/build/outputs/apk/debug/app-debug.apk.
+
+LIMITAÇÕES DA DEMO:
+- Interface demonstrativa local, baseada nos recursos recuperados do APK enviado.
+- Não conecta aos servidores originais, não tem multiplayer, login real, economia persistente ou mundo 3D.
+- Não substitui nem modifica o APK original.
