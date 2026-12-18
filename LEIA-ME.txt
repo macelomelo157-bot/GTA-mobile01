@@ -1,15 +1,17 @@
-LIFECITY ANDROID TEST — PROJETO PARA GERAR APK
+LIFECITY ANDROID TEST — PROJETO CORRIGIDO PARA COMPILAÇÃO
 
-Este pacote contém um projeto Android Studio com uma WebView que abre a demo LifeCity localmente.
-Ele NÃO é o APK compilado. O ambiente usado para preparar este pacote não possui Android SDK, Gradle ou ferramentas de assinatura, então não foi possível gerar um APK instalável aqui.
+CORREÇÃO DO ERRO DA IMAGEM:
+O projeto ficava dentro da pasta LifeCity_Android_Test, mas o workflow tentava executar chmod +x gradlew na raiz do repositório. Agora o workflow entra na pasta correta antes de executar o Gradle.
 
-COMO GERAR O APK:
-1. Abra este projeto no Android Studio (computador).
-2. Aguarde o Gradle sincronizar e instalar os componentes solicitados.
-3. Use Build > Build Bundle(s) / APK(s) > Build APK(s).
-4. O APK de teste será criado em app/build/outputs/apk/debug/app-debug.apk.
+O arquivo gradlew foi incluído. Na primeira execução ele baixa o Gradle 8.9 automaticamente. O workflow usa Java 17 e gera o APK de depuração.
 
-LIMITAÇÕES DA DEMO:
-- Interface demonstrativa local, baseada nos recursos recuperados do APK enviado.
-- Não conecta aos servidores originais, não tem multiplayer, login real, economia persistente ou mundo 3D.
-- Não substitui nem modifica o APK original.
+COMO USAR NO GITHUB:
+1. Extraia este ZIP.
+2. Envie o conteúdo para o repositório GitHub, mantendo a pasta LifeCity_Android_Test e a pasta .github.
+3. Abra a aba Actions.
+4. Execute “Build LifeCity Android APK” em Run workflow (ou faça um push).
+5. Quando terminar com sucesso, abra a execução e baixe o artifact “LifeCity-Demo-APK”.
+6. Dentro dele estará app-debug.apk para instalar no Android.
+
+IMPORTANTE:
+Este projeto gera um APK de demonstração com a interface local recuperada/reconstruída. Não é o jogo 3D original, não possui servidores, multiplayer, login real ou conexão com os serviços originais.
